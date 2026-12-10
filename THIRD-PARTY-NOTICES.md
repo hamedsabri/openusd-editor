@@ -30,3 +30,7 @@ Each remains under its own license, and those licenses govern those components.
 - Copyright (c) Uwe Kindler
 
 
+## Tinybvh
+- Upstream: https://github.com/jbikker/tinybvh
+- License: MIT License
+- Copyright (c) 2024 Jacco Bikker
